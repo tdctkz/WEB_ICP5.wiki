@@ -17,9 +17,17 @@
 
 To use the To-do application, I need to specify the task and the time to finish the task, and I must save it. This saved task then appears in an array of tasks that I can add or delete using selective options.
 
-Source code:
+In the countdown timer task, the user specifies a date, and using the date function of Javascript, we calculate the difference between the date specified by the user and today's date and divide that difference into days, hours, minutes, and seconds.
+
+Todos.component.html contains the HTML for the application, while todos.css contains CSS. Todos.ts is a typescript file that describes the behavior of the application. It contains the functions for the operations performed in the application.
+
+### Source code:
 
 [todos.component.css](https://github.com/tdctkz/WEB_ICP5/blob/main/sources/src/app/todos/todos.component.css)
+
 [todos.component.html](https://github.com/tdctkz/WEB_ICP5/blob/main/sources/src/app/todos/todos.component.html)
+
 [todos.component.spec.ts](https://github.com/tdctkz/WEB_ICP5/blob/main/sources/src/app/todos/todos.component.spec.ts)
+
 [todos.component.ts](https://github.com/tdctkz/WEB_ICP5/blob/main/sources/src/app/todos/todos.component.ts)
+
