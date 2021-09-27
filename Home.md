@@ -19,7 +19,7 @@ To use the To-do application, I need to specify the task and the time to finish 
 
 In the countdown timer task, the user specifies a date, and using the date function of Javascript, we calculate the difference between the date specified by the user and today's date and divide that difference into days, hours, minutes, and seconds.
 
-Todos.component.html contains the HTML for the application, while todos.css contains CSS. Todos.ts is a typescript file that describes the behavior of the application. It contains the functions for the operations performed in the application.
+[Todos.component.html](https://github.com/tdctkz/WEB_ICP5/blob/main/sources/src/app/todos/todos.component.html) contains the HTML for the application, while [todos.component.css](https://github.com/tdctkz/WEB_ICP5/blob/main/sources/src/app/todos/todos.component.css) contains CSS. [todos.component.ts](https://github.com/tdctkz/WEB_ICP5/blob/main/sources/src/app/todos/todos.component.ts) is a typescript file that describes the behavior of the application. It contains functions for the operations performed in the application such as: saveTdo, removeTodo, toogleTodocomplete, getcountdown.
 
 ### Source code:
 
@@ -31,3 +31,6 @@ Todos.component.html contains the HTML for the application, while todos.css cont
 
 [todos.component.ts](https://github.com/tdctkz/WEB_ICP5/blob/main/sources/src/app/todos/todos.component.ts)
 
+### Output
+Here is the home page after 'ng serve' and click on [http://localhost:4200](http://localhost:4200)
+![](https://github.com/tdctkz/WEB_ICP5/blob/main/documents/home.png)
