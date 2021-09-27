@@ -34,3 +34,6 @@ In the countdown timer task, the user specifies a date, and using the date funct
 ### Output
 Here is the home page after 'ng serve' and click on [http://localhost:4200](http://localhost:4200)
 ![](https://github.com/tdctkz/WEB_ICP5/blob/main/documents/output1.png)
+![](https://github.com/tdctkz/WEB_ICP5/blob/main/documents/output2.png)
+![](https://github.com/tdctkz/WEB_ICP5/blob/main/documents/output3.png)
+![](https://github.com/tdctkz/WEB_ICP5/blob/main/documents/output4.png)
